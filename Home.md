@@ -51,7 +51,7 @@ $ gpg --verify cryptomator-bitwarden-0.4.0-SNAPSHOT.jar.sig cryptomator-bitwarde
 ```
 You should see something like the following output:
 ```
-gpg: Signature made Sat Oct 14 12:39:07 2023 CEST
+gpg: Signature made Sun Jan  7 18:26:08 2024 CET
 gpg:                using RSA key 54CF8E1F55CE7E977A0E41895BFB2076ABC48776
 gpg: Good signature from "Ralph Plawetzki <ralph@purejava.org>" [unknown]
 ```
