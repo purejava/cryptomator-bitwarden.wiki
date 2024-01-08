@@ -4,7 +4,7 @@ Welcome to the cryptomator-bitwarden wiki!
 The plug-in is feature complete.
 
 # Usage
-cryptomator-bitwarden is a plug-in that extends the functionality of Cryptomator. With this plug-in configured, Cryptomator can use Bitwarden as a backend to store and retrieve passwords for vaults:
+cryptomator-bitwarden is a plug-in that extends the functionality of Cryptomator. With this plug-in configured, Cryptomator can use Bitwarden Secrets Manager as a backend to store and retrieve passwords for vaults:
 
 <img src="https://github.com/purejava/cryptomator-bitwarden/assets/1822238/8446cd11-15bc-4925-b4da-b244b33becf1" width="609" height="405">
 
@@ -19,7 +19,7 @@ Releases follow the release cycle of the [Bitwarden SDK](https://github.com/bitw
 The following is required to use the plug-in:
 - Cryptomator's `pluginDir` is available since release 1.6.0 Beta 2.
 - You need to set up a [Service Account](https://bitwarden.com/help/service-accounts/#create-a-service-account) in the [Bitwarden Secrets Manager](https://bitwarden.com/help/secrets-manager-quick-start/).
-- To configure and enable the plug-in for Cryptomator, you need to provide two environment variables, that let the plug-in login to Bitwarden. See below.
+- To configure and enable the plug-in for Cryptomator, you need to provide two environment variables, that let the plug-in login to Bitwarden Secrets Manager. See below.
 
 ## Plug it in Cryptomator
 The jar-file `cryptomator-bitwarden-RELEASE_TAG.jar` needs to be copied to Cryptomator. The default values for the `pluginDir` on an unchanged Crytomator installation on the different operating systems are:
