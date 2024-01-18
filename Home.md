@@ -45,13 +45,13 @@ Plug-in releases are signed. It is wise and more secure to check out for their i
 ## Integrity check
 You can check that the version of the cryptomator-bitwarden plug-in that you want to install is original and unmodified by verifying the file's signature.
 ## Verifying the file's signature
-For example, to check the signature of the file `cryptomator-bitwarden-0.4.0-SNAPSHOT.jar`, you can use this command:
+For example, to check the signature of the file `cryptomator-bitwarden-0.4.0-SNAPSHOT-fix-arch.jar`, you can use this command:
 ```
-$ gpg --verify cryptomator-bitwarden-0.4.0-SNAPSHOT.jar.sig cryptomator-bitwarden-0.4.0-SNAPSHOT.jar
+$ gpg --verify cryptomator-bitwarden-0.4.0-SNAPSHOT-fix-arch.jar.sig cryptomator-bitwarden-0.4.0-SNAPSHOT-fix-arch.jar
 ```
 You should see something like the following output:
 ```
-gpg: Signature made Wed Jan 10 06:27:21 2024 CET
+gpg: Signature made Thu Jan 18 19:38:54 2024 CET
 gpg:                using RSA key 54CF8E1F55CE7E977A0E41895BFB2076ABC48776
 gpg: Good signature from "Ralph Plawetzki <ralph@purejava.org>" [unknown]
 ```
