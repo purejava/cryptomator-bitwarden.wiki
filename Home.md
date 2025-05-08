@@ -30,10 +30,25 @@ The jar-file `cryptomator-bitwarden-RELEASE_TAG.jar` needs to be copied to Crypt
 | Windows | `%homepath%\AppData\Roaming\Cryptomator\Plugins` |
 
 ## Environment variables
+Two environment variables are needed to configure and enable the plug-in:
 | Var     | Hints |
 | ------- | ----------- |
 | BITWARDEN_ACCESS_TOKEN      | Generate it in your Bitwarden Service Account |
 | BITWARDEN_ORGANIZATION_ID   | Create a new organization for your Bitwarden Account. The organization id is visible as part of the URL, when you click on the organization |
+
+Optionally, starting with release `1.0.1` of the plug-in, you can configure the plug-in to use the Bitwarden Secrets Manager API and identity endpoints within the EU. Available endpoints are:
+| Endpoints |
+| ------- | 
+| US("https://api.bitwarden.com", "https://identity.bitwarden.com") |
+| EU("https://api.bitwarden.eu", "https://identity.bitwarden.eu")   |
+
+To use the EU endpoints, you need to provide two additional environment variables with the given values:
+| Var     | Value |
+| ------- | ----------- |
+| BITWARDEN_API_URL      | https://api.bitwarden.eu |
+| BITWARDEN_IDENTITY_URL | https://identity.bitwarden.eu |
+
+When you omit these or do not provide these exactly as described above, the US endpoints are used as a fall back.
 
 # Start using the plug-in
 After starting Cryptomator, the new password backend can be choosen on the **General** tab of the Cryptomator preferences as shown in the screenshot above.
@@ -45,13 +60,13 @@ Plug-in releases are signed. It is wise and more secure to check out for their i
 ## Integrity check
 You can check that the version of the cryptomator-bitwarden plug-in that you want to install is original and unmodified by verifying the file's signature.
 ## Verifying the file's signature
-For example, to check the signature of the file `cryptomator-bitwarden-0.5.0-SNAPSHOT.jar`, you can use this command:
+For example, to check the signature of the file `cryptomator-bitwarden-1.0.1.jar`, you can use this command:
 ```
-$ gpg --verify cryptomator-bitwarden-0.5.0-SNAPSHOT.jar.sig cryptomator-bitwarden-0.5.0-SNAPSHOT.jar
+$ gpg --verify cryptomator-bitwarden-1.0.1.jar.asc cryptomator-bitwarden-1.0.1.jar
 ```
 You should see something like the following output:
 ```
-gpg: Signature made Tue Apr 30 20:01:53 2024 CEST
+gpg: Signature made Thu May  8 08:39:10 2025 CEST
 gpg:                using RSA key 54CF8E1F55CE7E977A0E41895BFB2076ABC48776
 gpg: Good signature from "Ralph Plawetzki <ralph@purejava.org>" [unknown]
 ```
