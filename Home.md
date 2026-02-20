@@ -40,29 +40,17 @@ Since Cryptomator release 1.19.0 loading plugins is disabled by default and need
 
 Add the following there (example given for Mac):
 ```json
-{
-  ...
-  cryptomator.pluginDir: @{userhome}/Library/Application Support/Cryptomator/Plugins,
-  ...
-}
+cryptomator.pluginDir: @{userhome}/Library/Application Support/Cryptomator/Plugins
 ```
 
 For Linux:
 ```json
-{
-  ...
-  cryptomator.pluginDir: @{userhome}/.local/share/Cryptomator/plugins,
-  ...
-}
+cryptomator.pluginDir: @{userhome}/.local/share/Cryptomator/plugins
 ```
 
 For Windows:
 ```json
-{
-  ...
-  cryptomator.pluginDir: @{appdata}/Cryptomator/Plugins,
-  ...
-}
+cryptomator.pluginDir: @{appdata}/Cryptomator/Plugins
 ```
 
 ## Environment variables
