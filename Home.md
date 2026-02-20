@@ -31,14 +31,14 @@ The jar-file `cryptomator-bitwarden-RELEASE_TAG.jar` needs to be copied to Crypt
 
 Copy the plugin file into the appropriate directory.
 
-Since Cryptomator release 1.19.0 loading plugins is disabled by default and needs to be enabled manually. This can be done by editing an additional simple admin configuration, which persists even in case of updates. The admin config is a JSON file in an OS specific, user account independent location:
+Since Cryptomator release 1.19.0 loading plugins is disabled by default and needs to be enabled manually. This can be done by editing an additional simple admin configuration, which persists even in case of updates. The admin config is a file in an OS specific, user account independent location:
 | OS      | Admin Configuration |
 | ------- | ----------- |
 | Mac     | `/Library/Application Support/Cryptomator/config.properties` |
 | Linux   | `/etc/cryptmator/config.properties` |
 | Windows | `C:\ProgramData\Cryptomator\config.properties` |
 
-Add the following there (example given for Mac):
+Add the following line there (example given for Mac):
 ```properties
 cryptomator.pluginDir: @{userhome}/Library/Application Support/Cryptomator/Plugins
 ```
