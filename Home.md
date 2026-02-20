@@ -39,17 +39,17 @@ Since Cryptomator release 1.19.0 loading plugins is disabled by default and need
 | Windows | `C:\ProgramData\Cryptomator\config.properties` |
 
 Add the following there (example given for Mac):
-```json
+```properties
 cryptomator.pluginDir: @{userhome}/Library/Application Support/Cryptomator/Plugins
 ```
 
 For Linux:
-```json
+```properties
 cryptomator.pluginDir: @{userhome}/.local/share/Cryptomator/plugins
 ```
 
 For Windows:
-```json
+```properties
 cryptomator.pluginDir: @{appdata}/Cryptomator/Plugins
 ```
 
