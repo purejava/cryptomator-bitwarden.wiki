@@ -35,7 +35,7 @@ Since Cryptomator release 1.19.0 loading plugins is disabled by default and need
 | OS      | Admin Configuration |
 | ------- | ----------- |
 | Mac     | `/Library/Application Support/Cryptomator/config.properties` |
-| Linux   | `/etc/cryptmator/config.properties` |
+| Linux   | `/etc/cryptomator/config.properties` |
 | Windows | `C:\ProgramData\Cryptomator\config.properties` |
 
 Add the following line there (example given for Mac):
